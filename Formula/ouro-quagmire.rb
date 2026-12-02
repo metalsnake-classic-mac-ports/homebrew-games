@@ -6,6 +6,15 @@ class OuroQuagmire < Formula
   license "GPL-3.0-or-later"
   head "https://github.com/metalsnake-classic-mac-ports/Ouro-Quagmire.git", branch: "main"
 
+  bottle do
+    root_url "https://ghcr.io/v2/metalsnake-classic-mac-ports/games"
+    manifest_sha256 "62e65e4544fdecdeb7c4a433ac00766a3ab39b7abe0cd5ecf576b500ab7d2575"
+    sha256 cellar: :any, arm64_tahoe:   "07db1c5fef5f1d3222d245c07d05d768607d6bb11942617a2ccc041f3a290be6"
+    sha256 cellar: :any, arm64_sequoia: "4f30291422b56e5cd069bb9070a9dcb7e47e2c2ee26efbf2cc4dfc9d81f6442c"
+    sha256 cellar: :any, arm64_linux:   "9acc1422f3649d1259c1a0da6ea392b4f0d360beee1ba790e071b038731b6947"
+    sha256 cellar: :any, x86_64_linux:  "7db404522083f4b9159d906c992482d7ce3b387579a3fe5f9e21d19e62164e9f"
+  end
+
   depends_on "rust" => :build
   depends_on "sdl3"
 
