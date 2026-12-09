@@ -1,8 +1,8 @@
 class OuroHarry < Formula
   desc "Faithful port of the 1997 Mac game Harry the Handsome Executive"
   homepage "https://metalsnake-classic-mac-ports.github.io/Ouro-Harry-the-Handsome-Executive/"
-  url "https://github.com/metalsnake-classic-mac-ports/Ouro-Harry-the-Handsome-Executive/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "043a5f918a883e112e0bbd92b537e3a4189ec435b89f37d90a2f508bbb00270f"
+  url "https://github.com/metalsnake-classic-mac-ports/Ouro-Harry-the-Handsome-Executive/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "09861d5bb91bdc4b0818f84bdd811bd847dfefa6ebfc126de4d33a3f61db173d"
   license "GPL-3.0-or-later"
   head "https://github.com/metalsnake-classic-mac-ports/Ouro-Harry-the-Handsome-Executive.git", branch: "main"
 
@@ -19,8 +19,8 @@ class OuroHarry < Formula
   depends_on "sdl3"
 
   resource "ouro-framework" do
-    url "https://github.com/metalsnake-classic-mac-ports/ouro-framework/archive/refs/tags/v0.1.0.tar.gz"
-    sha256 "2ce7698275996cf87c2ed6d52915764c09a7bf4ab1b4d4f2bb6bfe724b80f499"
+    url "https://github.com/metalsnake-classic-mac-ports/ouro-framework/archive/refs/tags/v0.2.0.tar.gz"
+    sha256 "58e2d535328e383e39d7cf70031ce504d6f1aa6f05306c08c07a43c00a9bdf0c"
   end
 
   def install
