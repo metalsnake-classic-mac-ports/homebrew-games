@@ -8,11 +8,11 @@ class OuroHarry < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/metalsnake-classic-mac-ports/games"
-    manifest_sha256 "8b04be6010aecf9007e1cfba58a3e68168a82e9f080efd059a94a624444d943c"
-    sha256 cellar: :any, arm64_tahoe:   "61e67453a1a5901da508c5847f17f67140208349b1d41ea102322c35c073fedc"
-    sha256 cellar: :any, arm64_sequoia: "d93fc1b36b18b154c34228b1c808fba475e6725eb3d70b7aa6dd4bc174c89b2e"
-    sha256 cellar: :any, arm64_linux:   "55b4e20d60b92d6e8e0317b7ec2de190996fee7837356f078dfc972a7f4a4b85"
-    sha256 cellar: :any, x86_64_linux:  "eb52a94c53661f238a8775cc3ffc1218048aad6031d22e7ae4efa4b6e6e81da5"
+    manifest_sha256 "f0a74d3a40469acd6d7afb4f4a99134f885c837de2879d72417c1186a754b20b"
+    sha256 cellar: :any, arm64_tahoe:   "190e7779b44f8abebd134d5c289586e47a66335a9d98dfdd4ad28f357775fe3b"
+    sha256 cellar: :any, arm64_sequoia: "fbb5c3b785d0774fb68034a7dbd9d00507f08aae7659ed5cc4503be6ca5c67e3"
+    sha256 cellar: :any, arm64_linux:   "78bc4c029708c0f1f08df7477cc9933dfa5e4fc084e489223a2148f5e50cab46"
+    sha256 cellar: :any, x86_64_linux:  "3b9d77f9e51f5a1dd6d60eed07ae1392f92608c6e44ecf80d2ba64fe8b933513"
   end
 
   depends_on "rust" => :build
