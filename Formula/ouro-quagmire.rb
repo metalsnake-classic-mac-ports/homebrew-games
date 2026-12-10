@@ -1,8 +1,8 @@
 class OuroQuagmire < Formula
   desc "Faithful port of the Mac games Quagmire (1993) and Sammy the Cyclebot (1995)"
   homepage "https://metalsnake-classic-mac-ports.github.io/Ouro-Quagmire/"
-  url "https://github.com/metalsnake-classic-mac-ports/Ouro-Quagmire/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "7a4590849b4ae558e0770414c0c9f0cfbb4d3a39df6cf78fd101d0da4778495b"
+  url "https://github.com/metalsnake-classic-mac-ports/Ouro-Quagmire/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "70456fa6d8aa8c7467e07332a92da4d378c4b2832f78ce8cc743ef94c64b7383"
   license "GPL-3.0-or-later"
   head "https://github.com/metalsnake-classic-mac-ports/Ouro-Quagmire.git", branch: "main"
 
@@ -19,8 +19,8 @@ class OuroQuagmire < Formula
   depends_on "sdl3"
 
   resource "ouro-framework" do
-    url "https://github.com/metalsnake-classic-mac-ports/ouro-framework/archive/refs/tags/v0.2.0.tar.gz"
-    sha256 "58e2d535328e383e39d7cf70031ce504d6f1aa6f05306c08c07a43c00a9bdf0c"
+    url "https://github.com/metalsnake-classic-mac-ports/ouro-framework/archive/refs/tags/v0.4.0.tar.gz"
+    sha256 "f44714350453a16d2a2467b03bf61749fb2020a8013af4554c9f3ae3ce3a1fad"
   end
 
   def install
